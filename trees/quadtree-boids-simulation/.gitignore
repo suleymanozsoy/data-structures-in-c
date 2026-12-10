@@ -1,0 +1,20 @@
+# Build outputs
+build/
+boids
+boids.exe
+bench
+bench.exe
+run_tests
+run_tests.exe
+tests_asan
+bench_asan
+*.o
+*.a
+*.dSYM/
+test_output.txt
+
+# Editor / OS
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
